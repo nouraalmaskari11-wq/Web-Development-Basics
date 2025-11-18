@@ -1,3 +1,6 @@
 Introduction to Web Development
 
 Web development is the process of building and maintaining websites and web applications that run on the internet. It involves creating the structure, design, functionality, and content that users interact with. Web development is typically divided into three main parts: frontend, which deals with what users see; backend, which handles the server and application logic; and databases, which store and manage data. A successful web developer combines these elements to create responsive, user-friendly, and efficient web experiences.
+
+Frontend:
+The frontend is the part of the website that users see and interact with. It includes layouts, design, and user interface elements. Frontend developers use HTML, CSS, and JavaScript. Frameworks like React, Angular, and Vue.js help build interactive applications. The goal is to provide a smooth and responsive user experience.
