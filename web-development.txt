@@ -4,3 +4,6 @@ Web development is the process of building and maintaining websites and web appl
 
 Frontend:
 The frontend is the part of the website that users see and interact with. It includes layouts, design, and user interface elements. Frontend developers use HTML, CSS, and JavaScript. Frameworks like React, Angular, and Vue.js help build interactive applications. The goal is to provide a smooth and responsive user experience.
+
+Backend:
+The backend handles the logic, server, and database interactions. It processes requests from the frontend and returns data. Common backend languages include Python, Java, PHP, and Node.js. Frameworks like Django, Flask, and Express simplify backend development. Security and performance are important backend considerations.
