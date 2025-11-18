@@ -7,3 +7,6 @@ The frontend is the part of the website that users see and interact with. It inc
 
 Backend:
 The backend handles the logic, server, and database interactions. It processes requests from the frontend and returns data. Common backend languages include Python, Java, PHP, and Node.js. Frameworks like Django, Flask, and Express simplify backend development. Security and performance are important backend considerations.
+
+Database:
+Databases store and manage data for web applications. They can be relational like MySQL or PostgreSQL, or NoSQL like MongoDB. The backend communicates with the database to retrieve or save information. Proper database design ensures efficiency and scalability. Security and backups are critical to protect data.
